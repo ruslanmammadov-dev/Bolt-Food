@@ -1,0 +1,115 @@
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\bin\Debug\net8.0\appsettings.json
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\bin\Debug\net8.0\Bolt Food.staticwebassets.endpoints.json
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\bin\Debug\net8.0\Bolt Food.exe
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\bin\Debug\net8.0\Bolt Food.deps.json
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\bin\Debug\net8.0\Bolt Food.runtimeconfig.json
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\bin\Debug\net8.0\Bolt Food.dll
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\bin\Debug\net8.0\Bolt Food.pdb
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\bin\Debug\net8.0\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\bin\Debug\net8.0\MimeMapping.dll
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\bin\Debug\net8.0\Npgsql.dll
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\bin\Debug\net8.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\bin\Debug\net8.0\Supabase.dll
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\bin\Debug\net8.0\Supabase.Core.dll
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\bin\Debug\net8.0\Supabase.Functions.dll
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\bin\Debug\net8.0\Supabase.Gotrue.dll
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\bin\Debug\net8.0\Supabase.Postgrest.dll
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\bin\Debug\net8.0\Supabase.Realtime.dll
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\bin\Debug\net8.0\Supabase.Storage.dll
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\bin\Debug\net8.0\System.Reactive.dll
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\bin\Debug\net8.0\Websocket.Client.dll
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\obj\Debug\net8.0\Bolt Food.csproj.AssemblyReference.cache
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\obj\Debug\net8.0\Bolt Food.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\obj\Debug\net8.0\Bolt Food.AssemblyInfoInputs.cache
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\obj\Debug\net8.0\Bolt Food.AssemblyInfo.cs
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\obj\Debug\net8.0\Bolt Food.csproj.CoreCompileInputs.cache
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\obj\Debug\net8.0\Bolt Food.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\obj\Debug\net8.0\Bolt Food.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\obj\Debug\net8.0\scopedcss\bundle\Bolt Food.styles.css
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\obj\Debug\net8.0\staticwebassets\msbuild.Bolt Food.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\obj\Debug\net8.0\staticwebassets\msbuild.Bolt Food.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\obj\Debug\net8.0\staticwebassets\msbuild.build.Bolt Food.props
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.Bolt Food.props
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.Bolt Food.props
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\obj\Debug\net8.0\Bolt Food.csproj.Up2Date
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\obj\Debug\net8.0\Bolt Food.dll
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\obj\Debug\net8.0\refint\Bolt Food.dll
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\obj\Debug\net8.0\Bolt Food.pdb
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\obj\Debug\net8.0\Bolt Food.genruntimeconfig.cache
+C:\Users\rusla\Desktop\Bolt Food\Bolt Food\obj\Debug\net8.0\ref\Bolt Food.dll
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\obj\Debug\net8.0\Bolt Food.csproj.AssemblyReference.cache
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\obj\Debug\net8.0\Bolt Food.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\obj\Debug\net8.0\Bolt Food.AssemblyInfoInputs.cache
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\obj\Debug\net8.0\Bolt Food.AssemblyInfo.cs
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\obj\Debug\net8.0\Bolt Food.csproj.CoreCompileInputs.cache
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\obj\Debug\net8.0\Bolt Food.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\obj\Debug\net8.0\Bolt Food.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\obj\Debug\net8.0\Bolt Food.dll
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\obj\Debug\net8.0\refint\Bolt Food.dll
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\obj\Debug\net8.0\Bolt Food.pdb
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\bin\Debug\net8.0\appsettings.json
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\bin\Debug\net8.0\Bolt Food.staticwebassets.endpoints.json
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\bin\Debug\net8.0\Bolt Food.exe
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\bin\Debug\net8.0\Bolt Food.deps.json
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\bin\Debug\net8.0\Bolt Food.runtimeconfig.json
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\bin\Debug\net8.0\Bolt Food.dll
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\bin\Debug\net8.0\Bolt Food.pdb
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\bin\Debug\net8.0\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\bin\Debug\net8.0\MimeMapping.dll
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\bin\Debug\net8.0\Npgsql.dll
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\bin\Debug\net8.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\bin\Debug\net8.0\Supabase.dll
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\bin\Debug\net8.0\Supabase.Core.dll
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\bin\Debug\net8.0\Supabase.Functions.dll
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\bin\Debug\net8.0\Supabase.Gotrue.dll
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\bin\Debug\net8.0\Supabase.Postgrest.dll
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\bin\Debug\net8.0\Supabase.Realtime.dll
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\bin\Debug\net8.0\Supabase.Storage.dll
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\bin\Debug\net8.0\System.Reactive.dll
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\bin\Debug\net8.0\Websocket.Client.dll
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\obj\Debug\net8.0\scopedcss\bundle\Bolt Food.styles.css
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\obj\Debug\net8.0\Bolt Food.csproj.Up2Date
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\obj\Debug\net8.0\Bolt Food.genruntimeconfig.cache
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\obj\Debug\net8.0\ref\Bolt Food.dll
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\rusla\Desktop\Bolt Food Project\Bolt Food\Bolt Food\obj\Debug\net8.0\swae.build.ex.cache

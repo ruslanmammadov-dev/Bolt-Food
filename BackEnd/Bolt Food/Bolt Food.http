@@ -1,0 +1,6 @@
+@Bolt_Food_HostAddress = http://localhost:5015
+
+GET {{Bolt_Food_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

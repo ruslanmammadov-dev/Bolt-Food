@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bolt Food Local</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="api.js"></script>
+</head>
+<body>
+
+  <div class="container">
+    <nav class="navbar">
+      <a href="index.html" class="brand">bolt food</a>
+      <div class="nav-right">
+        <span class="location-badge hover">📍 Oxford Street, London</span>
+        <div id="navbar-auth" style="display:flex; align-items:center; gap: 15px;"></div>
+      </div>
+    </nav>
+
+    <div class="category-scroll" id="cat-container">
+      <button class="category-btn active" onclick="loadPageData()">
+        <span>🍴</span>
+        <span>All</span>
+      </button>
+    </div>
+
+    <h2 style="margin-bottom: 20px; font-size: 24px;">Popular Items</h2>
+
+    <div class="foods-grid" id="foods-container">
+      <div class="loading">Loading data...</div>
+    </div>
+  </div>
+
+  <script>
+    setupNavbar(); // From api.js
+
+    async function loadPageData(categoryId = null) {
+      document.getElementById('foods-container').innerHTML = '<div class="loading">Loading...</div>';
+      
+      // Load Categories if empty
+      if(document.getElementById('cat-container').childElementCount <= 1) {
+        const cats = await fetchCategories();
+        const catBox = document.getElementById('cat-container');
+        catBox.innerHTML = `
+          <button class="category-btn ${categoryId===null ? 'active' : ''}" onclick="loadPageData()">
+            <span>🍴</span>
+            <span>All</span>
+          </button>`;
+        cats.forEach(c => {
+          catBox.innerHTML += `
+            <button class="category-btn ${categoryId===c.id ? 'active' : ''}" onclick="loadPageData(${c.id})">
+              <span>${c.icon || '📦'}</span>
+              <span>${c.name}</span>
+            </button>`;
+        });
+      } else {
+        const btns = document.querySelectorAll('.category-btn');
+        btns.forEach(btn => btn.classList.remove('active'));
+      }
+
+      // Load Foods
+      const foods = await fetchFoods(categoryId);
+      const foodBox = document.getElementById('foods-container');
+      
+      if(foods.length === 0) {
+        foodBox.innerHTML = '<div class="loading">No items found.</div>';
+        return;
+      }
+
+      foodBox.innerHTML = '';
+      foods.forEach(f => {
+        const imgSrc = f.imageUrl && f.imageUrl.trim() !== '' ? f.imageUrl : 'https://cdn-icons-png.flaticon.com/512/3170/3170733.png';
+        foodBox.innerHTML += `
+          <div class="food-card">
+            <img src="${imgSrc}" style="object-fit: cover;" alt="">
+            <div class="food-info">
+              <div class="food-title">${f.name}</div>
+              <div class="food-desc">${f.description || 'No description available'}</div>
+              <div class="food-footer">
+                <span class="food-price">£ ${f.price.toFixed(2)}</span>
+                <button class="add-btn" onclick="alert('Added to cart!')">+</button>
+              </div>
+            </div>
+          </div>
+        `;
+      });
+    }
+
+    loadPageData();
+  </script>
+</body>
+</html>
